@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promociones - Frostella</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="img/favicom.webp">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <div id="contenedor">
+        <div id="principal">
+            <header>
+                <h1>Promociones - Frostella</h1>
+                <audio autoplay loop>
+    <source src="audio/7 AM   Animal Crossing Gamecube OST 59.mp3" type="audio/mpeg">
+</audio>
+                <nav>
+                    <ul id="web">
+                        <li><a href="index.html"><i class="fa-solid fa-house"></i>Inicio</a></li>
+                        <li><a href="blog.html"><i class="fa-solid fa-book"></i>Blog</a></li>
+                        <li><a href="menu.html"><i class="fa-solid fa-ice-cream"></i>Menu</a></li>
+                        <li><a href="videos.html"><i class="fa-solid fa-video"></i>Videos</a></li>
+                        <li><a href="nosotros.html"><i class="fa-solid fa-users"></i>Nosotros</a></li>
+                        <li><a href="contactos.html"><i class="fa-solid fa-address-card"></i>Contactos</a></li>
+                        <li><a href="promociones.html"><i class="fa-solid fa-tags"></i>Promociones</a></li>
+                        <li><a href="Combos.html"><i class="fa-solid fa-box"></i>Combos</a></li>
+                    </ul>
+                </nav>
+            </header>
+        
+            <div class="titulo">
+                <h1>Promociones Especiales</h1>
+            </div>
+
+    <section class="promo-principal">
+
+        <div class="promo-card">
+
+            <img src="img/promocion.webp" alt="Promoción">
+
+            <h2>2x1 en Helados Clásicos</h2>
+
+            <p>
+                Solo este fin de semana.
+            </p>
+
+            <button onclick="cupon()">
+                Reclamar Cupón
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="otras-promos">
+
+        <div class="card">
+
+            <img src="img/Chocolate.webp" alt="Promoción">
+
+            <h3>Sundae Especial</h3>
+
+            <p>20% de descuento.</p>
+
+            <a href="galeria.html">Ver más</a>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/fresa.avif" alt="Promoción">
+
+            <h3>Malteadas</h3>
+
+            <p>Lleva 2 y paga 1.</p>
+
+            <a href="galeria.html">Ver más</a>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/vainilla.avif" alt="Promoción">
+
+            <h3>Combo Kids</h3>
+
+            <p>Incluye sorpresa.</p>
+
+            <a href="galeria.html">Ver más</a>
+
+        </div>
+
+    </section>
+
+    <script>
+
+        function cupon(){
+
+            Swal.fire({
+                title:"🎉 ¡Cupón obtenido!",
+                text:"Código: FROST20",
+                icon:"success",
+                confirmButtonText:"Aceptar"
+            });
+
+        }
+
+    </script>
+    </div>
+                <section>
+                <footer>
+                    <p class="parrafoC">¡Síguenos en nuestras redes sociales!</p>
+                    <nav class="menu">
+                        <ul class="redes-sociales">
+                            <li><a href="https://www.facebook.com/frostella" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+                            <li><a href="https://www.instagram.com/frostella" target="_blank"><i class="fab fa-instagram"></i></a></li>
+                            <li><a href="https://www.twitter.com/frostella" target="_blank"><i class="fab fa-twitter"></i></a></li>
+                            <li><a href="https://www.tiktok.com/@frostella" target="_blank"><i class="fab fa-tiktok"></i></a></li>
+                        </ul>
+                    </nav>
+                </footer>
+            </section>
+</body>
+</html>
